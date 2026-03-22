@@ -8,7 +8,10 @@ function Sidebar() {
         fetch("https://react-ecommerce-backend-920a.onrender.com/api/products")
             .then((res) => res.json())
             .then((data) => {
-                setCategories(data);
+                const uniqueCategories = [
+                    ...new Set(data.map(product => product.category))
+                ];
+                setCategories(uniqueCategories);
             })
             .catch((err) => {
                 console.error("Error fetching categories:", err);
