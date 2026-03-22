@@ -5,7 +5,7 @@ function Sidebar() {
     const [categories, setCategories] = useState([]);
 
     useEffect(() => {
-        fetch("http://localhost:5000/api/categories")
+        fetch("https://react-ecommerce-backend-920a.onrender.com")
             .then((res) => res.json())
             .then((data) => {
                 setCategories(data);
