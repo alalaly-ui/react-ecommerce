@@ -15,7 +15,7 @@ const ProductList = () => {
 
     // Fetch products when component loads
     useEffect(() => {
-        fetch("https://react-ecommerce-backend-920a.onrender.com")
+        fetch("https://react-ecommerce-backend-920a.onrender.com/api/products")
             .then((res) => res.json())
             .then((data) => {
                 setProducts(data); // Save API data into state
